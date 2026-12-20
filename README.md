@@ -6,7 +6,7 @@ Caldera turns details from a single image into reusable surfaces. Pick the hamme
 
 [Watch the film in 1080p](https://github.com/gokayfem/caldera/releases/download/v1.0.0/Caldera-1080p.mp4) · [Get the 4K master](https://github.com/gokayfem/caldera/releases/download/v1.0.0/Caldera-4K.mp4) · [Download the offline viewer](https://github.com/gokayfem/caldera/releases/download/v1.0.0/Caldera.html) · [Get the Blender library](https://github.com/gokayfem/caldera/releases/download/v1.0.0/Caldera-Materials.zip)
 
-[![Copper basin in the reference, the six texture maps and a rotating shader ball](example/process.gif)](https://github.com/gokayfem/caldera/releases/tag/v1.0.0)
+[![All 24 shader balls converge on their source regions before the copper material breakdown](example/process.gif)](https://github.com/gokayfem/caldera/releases/tag/v1.0.0)
 
 ## Explore the scene
 
@@ -89,7 +89,7 @@ python film/index.py
 bash film/master.sh
 ```
 
-The film shows copper, marble, willow, fern and zellige. Its OpenGL renderer samples the mapped surface at several times within each shutter interval. The [score](film/score.py) synthesizes the water bed, struck notes, bass and percussion. The full film uses the original scene from the Studio archive when available. A smaller preview is bundled as a fallback.
+The film opens on all 24 shader balls. Each one moves to the spot it came from in the bathhouse. Five close-ups follow copper, marble, willow, fern and zellige from their source regions to the lit material. Its OpenGL renderer samples the mapped surface at several times within each shutter interval. The [score](film/score.py) synthesizes the water bed, struck notes, bass and percussion. The full film uses the original scene from the Studio archive when available. A smaller preview is bundled as a fallback.
 
 ## Make your own
 

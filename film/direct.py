@@ -275,49 +275,74 @@ def studio(i):
     return read("renders/" + rows[i - 1]["slug"] + ".png", 632)
 
 
+# Neighbouring cards converge on nearby coordinates in the source photograph.
+# Each value is a one-based catalogue id. Keep the full set visible on frame zero.
+OPENING_GRID = (
+    18,
+    16,
+    14,
+    19,
+    6,
+    5,
+    17,
+    15,
+    4,
+    9,
+    23,
+    3,
+    13,
+    12,
+    24,
+    21,
+    2,
+    7,
+    10,
+    11,
+    20,
+    22,
+    1,
+    8,
+)
+assert sorted(OPENING_GRID) == list(range(1, len(rows) + 1))
+
+
 def intro(t):
-    z = 1.231 - 0.19 * out(t, -0.14, 4.85) - 0.008 * t
-    at = shot(z, 953, 486 + t * 11)
-    vignette(0.64)
-    title = smooth(t, 0.19, 0.89) * (1.0 - smooth(t, 2.48, 3.01))
-    dark(0.45 * title)
-    label(
-        "Caldera",
-        960,
-        487 + 27 * (1 - out(t, 0.17, 1.47)),
-        189,
-        title,
-        "serif",
-        0.0,
-        cream,
-        True,
-        0.91 + 0.024 * t,
-    )
-    label(
-        "ONE SCENE   /   24 MATERIALS",
-        960,
-        645,
-        23,
-        smooth(t, 0.64, 1.2) * title,
-        "mono",
-        3.0,
-        gold,
-        True,
-    )
-    for i, row in enumerate(sorted(rows, key=lambda r: r["center"][0])):
-        x, y = at(*row["center"])
-        dt = t - 2.78 - 0.041 * i
-        a = out(dt, 0.0, 0.21) * (1.0 - smooth(t, 4.33, 4.75))
-        dot(x, y, 8.0, a * 0.99)
+    # The first 2.8 seconds are an uninterrupted, edge-to-edge material plate.
+    # The slow optical push is isotropic so none of the balls change aspect.
+    push = 0.985 + 0.047 * smooth(t, -0.55, 3.20)
+    at = shot(1.0 + 0.054 * (1.0 - smooth(t, 2.82, 4.8)), 960, 540)
+    vignette(0.50)
+    dark(1.0 - 0.91 * smooth(t, 2.85, 3.96) - 0.09 * smooth(t, 4.04, 4.73))
+    pins = []
+    for i, mid in enumerate(OPENING_GRID):
+        col, row = i % 6, i // 6
+        sx, sy = (col + 0.5) * 320.0, (row + 0.5) * 270.0
+        tx, ty = at(*rows[mid - 1]["center"])
+        # Contract before translating so adjacent samples do not cross.
+        age = t - 2.80 - 0.052 * col - 0.022 * row
+        shrink = smooth(age, 0.0, 0.94)
+        fly = smooth(age, 0.35, 1.08)
+        x, y = lerp(sx, tx, fly), lerp(sy, ty, fly)
+        w = lerp(315.0, 15.0, shrink)
+        h = lerp(265.0, 15.0, shrink)
+        fade = smooth(age, 0.79, 0.99)
+        if fade < 1.0:
+            # Clamp the blank sides of each studio render to fill a 16:9 grid.
+            u, v = w / h / push, 1.0 / push
+            crop = (0.5 - 0.5 * u, 0.5 - 0.5 * v, u, v)
+            photo(studio(mid), x - w / 2, y - h / 2, w, h, 1.0 - fade, crop)
+        pins.append((x, y, fade, age))
+    for x, y, fade, age in pins:
+        a = fade * (1.0 - smooth(t, 4.39, 4.75))
+        dot(x, y, 7.4, a)
         dot(
             x,
             y,
-            14.0 + 20.0 * out(dt, 0.05, 0.8),
-            a * (1 - smooth(dt, 0.29, 0.8)),
+            11.0 + 22.0 * out(age, 0.93, 1.54),
+            a * (1 - smooth(age, 1.10, 1.51)),
             gold,
             7,
         )
-    dark(1.0 - smooth(t, 0.0, 0.47))
 
 
 def detail(t, k):
@@ -486,6 +511,8 @@ def frame(t):
         if 4.8 <= t < 28.8
         else 2
     )
+    if 2.8 <= t < 4.28:
+        count = 7
     if t < 2.7 or t > 33.55:
         count = 1
     accum.use()
