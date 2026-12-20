@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caldera — A bathhouse in 24 materials</title>
+<style>__STYLES__</style>
+</head><body>
+<header>
+<div class="brand"><svg viewBox="-22 -22 44 44" width="35" height="35" fill="none" stroke="currentColor" stroke-width="1.45"><circle r="19"/><g transform="rotate(-28)"><ellipse rx="19" ry="9"/><ellipse rx="19" ry="14"/><path d="M-19 0H19"/></g></svg>Caldera</div>
+<span class="meta">Material library <span>/</span> 24 surfaces</span>
+<nav><button id="sceneOpen"><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 17 6-6 4 4 4-5 6 7"/><circle cx="8" cy="8" r="1"/></svg>Scene</button><button id="indexOpen"><svg viewBox="0 0 24 24"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Index</button></nav>
+</header>
+<main>
+<section class="stage">
+<div class="modes"><button data-mode="studio">Studio</button><button data-mode="relight">Relight</button><button data-mode="maps">Maps</button></div>
+<div id="viewport" class="studio">
+  <img id="ball" alt="Studio rendering" draggable="false">
+  <canvas id="live" hidden></canvas>
+  <img id="plate" hidden alt="Texture map" draggable="false">
+  <span id="loading" hidden></span>
+</div>
+<div class="under"><button id="previous" title="Previous material (←)" aria-label="Previous material">←</button><span id="hint"></span><button id="next" title="Next material (→)" aria-label="Next material">→</button></div>
+<div id="tools" hidden>
+  <label>Light <input id="light" type="range" min="-180" max="180" value="0"></label>
+  <label>Relief <input id="relief" type="range" min="0" max="200" value="100"></label>
+  <label>Roughness <input id="rough" type="range" min="0" max="175" value="100"></label>
+  <button id="reset">Reset</button>
+</div>
+</section>
+<aside>
+<div class="copy">
+<div id="category" class="small"></div>
+<h1 id="name"></h1>
+<p id="note"></p>
+</div>
+<div class="channels">
+<div class="small bar">Texture maps <span>2048 × 2048</span></div>
+<div id="maps"></div>
+</div>
+<div class="field">
+<div class="small bar">Source region <button id="expandScene">Explore scene ↗</button></div>
+<div id="field" class="scene"></div>
+</div>
+</aside>
+</main>
+<footer><div id="rail"></div></footer>
+<dialog id="over">
+<div class="modalbar"><h2 id="heading">The bathhouse</h2><button id="close" aria-label="Close">×</button></div>
+<div id="bigscene" class="scene"></div>
+<div id="caption"></div><div id="filters"></div><div id="grid"></div>
+</dialog>
+<script type="application/json" id="source">__DATA__</script><script>__APP__</script>
+<!-- __LICENSE__ -->
+</body></html>

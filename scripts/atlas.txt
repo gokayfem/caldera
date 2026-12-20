@@ -1,0 +1,24 @@
+Rosso breccia|Stone|1503 872 106 78|1.5|0.0024|Pale calcite threads split the oxblood stone into angular islands. The polished veins carry almost no relief.|marble
+Planished copper|Metal|1648 762 124 62|1.5|0.010|Overlapping blows dish the surface. A rolled lip catches a different highlight from the floor of each dent.|hammer
+Verdigris|Metal|1573 473 68 210|1.5|0.0038|Islands of bare copper show through blue-green corrosion. The oxidized layer is rougher and less metallic.|oxide
+Lagoon zellige|Ceramic|600 715 46 27|1.5|0.012|Each hand-cut square has a slightly different tilt and glaze depth. Exposed grout interrupts the reflections.|tile
+Sienna limewash|Finish|1785 366 244 241|1.5|0.0042|Broad overlapping trowel marks sit over a finer sand grain. Small pockets interrupt the burnished finish.|plaster
+Charred cedar|Timber|1483 427 43 222|1.5|0.013|Narrow flutes run parallel to long carbonized fibres. The raised ridges catch a silver edge.|cedar
+Satin brass|Metal|1743 644 41 8|1.5|0.00065|Parallel polish lines stretch the reflection along the direction of machining. Fine wear interrupts the satin finish.|brass
+Celadon crackle|Ceramic|1828 816 53 48|1.5|0.0016|A pale jade glaze pools against a charcoal body. Two generations of fine crazing cross the surface.|celadon
+Reeded glass|Optical|1344 467 102 126|1.5|0.009|Parallel lens ridges bend the light. The wash of warm color comes mostly from the room behind the panel.|glass
+Oiled walnut|Timber|395 779 100 32|1.5|0.0019|Warm heartwood and thin latewood lines bend around a slow knot. The grain opens into darker elongated pores.|walnut
+Basket willow|Fibre|412 899 78 74|1.5|0.020|Flat warm cane travels over and under the vertical stakes. Deep contact shadows separate the crossings.|basket
+Undyed linen|Fibre|536 774 36 86|1.5|0.0054|Uneven warp and weft form a low-relief plain weave. The thick slubs inherit the color of the flax.|linen
+Ivory terry|Fibre|308 738 117 31|1.5|0.008|Tiny open cotton loops lean in different directions across a warm ivory backing. A soft grazing sheen lifts their tips.|terry
+Cavern basalt|Stone|909 98 276 117|1.5|0.046|Oblique fracture planes expose darker seams between rough, granular layers of volcanic rock.|basalt
+Waterline basalt|Stone|420 579 94 83|1.5|0.028|Polished ridges and broken shelves appear under a patchy film of water. The dry recesses remain granular.|wetrock
+Cushion moss|Botanical|432 298 47 47|1.5|0.021|Yellow-green growth clusters on a dark damp substrate. A second layer picks out the small tips of the shoots.|moss
+Elephant ear|Botanical|214 566 55 28|1.5|0.007|A pale raised midrib feeds curved lateral veins. The blade puckers between veins and carries a waxy gloss.|leaf
+Fern canopy|Botanical|261 286 89 37|1.5|0.017|Slender fronds break into opposing pinnae. Overlaps build a low relief over the dark ground cover.|fern
+Cast portal|Stone|967 258 93 16|1.5|0.006|The light face of the concrete ring holds small blowholes and low-contrast aggregate below the cast skin.|cast
+Wet flagstone|Stone|679 932 129 128|1.5|0.021|A broken pavement of dark slate with pale open joints. Water collects on flatter faces and in the larger depressions.|slate
+Honey terrazzo|Stone|1342 844 132 70|1.5|0.0022|Two sizes of marble chips sit flush in ochre cement. Hard stone and binder polish at different rates.|terrazzo
+River shingle|Stone|1242 901 214 27|1.5|0.057|Individual elliptical pebbles meet in dark, recessed joints. The highest points are polished by water.|pebbles
+Blackened steel|Metal|1520 505 15 173|1.5|0.0013|Dark oxide covers the steel frame. Brighter worn metal breaks through in thin scuffs and specks.|steel
+Spring water|Optical|1112 717 151 35|1.5|0.014|Broad swells carry a second set of short crossing ripples. The green-blue deepens as the optical path gets longer.|water
