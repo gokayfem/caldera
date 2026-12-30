@@ -100,3 +100,25 @@ Use the [atlas](scripts/atlas.txt) to choose a patch and give it a unique tag. T
 Built with [Shader Skills](https://github.com/gokayfem/shader-skills/tree/6b5b79a60355a65126fede68501b22306bfc43be), including lattice, hash and color functions. The material studies in [GLSL Studies](https://github.com/gokayfem/glsl-studies) informed the hammering, joinery and oxidation techniques. The interactive renderer uses [Three.js](https://threejs.org/).
 
 Original code and included assets are available under [MIT](LICENSE) to the extent rights apply. Retain the notices for [Shader Skills](scripts/shader-skills-LICENSE), [GLSL Studies](scripts/glsl-studies-LICENSE) and [Three.js](web/three-LICENSE).
+
+## Citation
+
+If you use this repository in your work, please cite it using the BibTeX below or the [citation metadata](CITATION.cff). Please also cite any third-party work you use.
+
+Repository maintained by [Gökay Aydoğan](https://www.researchgate.net/profile/Goekay-Aydogan-2) at [fal.ai](https://fal.ai) ([ORCID](https://orcid.org/0000-0002-2343-9433) · [gokay@fal.ai](mailto:gokay@fal.ai)).
+
+<details>
+<summary>📚 <i>BibTeX</i></summary>
+
+```bibtex
+@misc{aydogan2026caldera,
+  author       = {Gökay Aydoğan},
+  title        = {{Caldera}},
+  year         = {2026},
+  howpublished = {\url{https://github.com/gokayfem/caldera}},
+  note         = {GitHub repository, fal.ai},
+  url          = {https://github.com/gokayfem/caldera}
+}
+```
+
+</details>
